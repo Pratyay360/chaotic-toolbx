@@ -20,4 +20,12 @@ for attempt in 1 2 3; do
     fi
 done
 
+
+sudo groupadd -f flutter
+
+
+
+sudo chmod -R :flutter /opt/flutter
+
+
 exit 1
